@@ -90,7 +90,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 - Họ và tên: Vũ Gia Linh
 - Mã học viên: 2A202603677
-- Lớp: <!-- Điền -->
+- Lớp: Track 1
 - Ngành đã chọn: HR / tuyển dụng
 
 | Mục | File |
