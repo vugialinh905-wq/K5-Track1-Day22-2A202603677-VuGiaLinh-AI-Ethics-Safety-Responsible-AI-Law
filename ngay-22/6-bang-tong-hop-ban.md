@@ -11,7 +11,7 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
+| HR / tuyển dụng (Vũ Gia Linh) | Cao: kết quả lọc hồ sơ quyết định ai được phỏng vấn, ảnh hưởng thẳng tới cơ hội việc làm; ứng viên thường không biết hồ sơ bị AI chấm | Opportunity loss, Dignity loss (iTutorGroup, Workday) | Giả thuyết, nguồn không công bố kiến trúc: logic quyết định do người lập trình (iTutorGroup) và model hoặc dữ liệu huấn luyện (Workday) | Recruiter hoặc HR xem lại mọi hồ sơ bị AI loại trước khi gửi thư từ chối, có quyền gạt kết quả; kiểm định kỳ tỷ lệ qua vòng theo nhóm tuổi và giới tính |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 
