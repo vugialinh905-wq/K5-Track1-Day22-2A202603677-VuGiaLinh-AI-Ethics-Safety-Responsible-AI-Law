@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — iTutorGroup: phần mềm nhận hồ sơ tự động loại ứng viên lớn tuổi (EEOC v. iTutorGroup)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | iTutorGroup, Inc., Tutor Group Limited và Shanghai Ping'An Intelligent Education Technology Co. Ltd. · phần mềm nhận hồ sơ ứng viên gia sư trực tuyến (tutor application software) của thương hiệu "iTutorGroup" |
+| 2. Thời gian, địa điểm / bối cảnh | Từ cuối 3/2020 đến đầu 4/2020 · ứng viên ở Mỹ nộp hồ sơ qua website để dạy tiếng Anh trực tuyến cho học sinh ở Trung Quốc · EEOC (cơ quan chống phân biệt đối xử việc làm của Mỹ) kiện ngày 05/05/2022 tại E.D.N.Y., kết thúc bằng consent decree ngày 08/09/2023 |
+| 3. AI được dùng để làm gì | Nhận và sàng lọc hồ sơ ứng viên gia sư; form nộp hồ sơ hỏi ngày sinh và phần mềm tự động từ chối theo tuổi và giới tính |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra (theo cáo buộc của EEOC, công ty phủ nhận):** phần mềm được lập trình để tự động từ chối nữ từ 55 tuổi và nam từ 60 tuổi. Một ứng viên nộp bằng ngày sinh thật bị từ chối ngay, hôm sau nộp lại với ngày sinh gần hơn và thông tin còn lại giữ nguyên thì được mời phỏng vấn. Vụ việc kết thúc bằng thỏa thuận, không có phán quyết về lỗi. |
+| 5. Số liệu có nguồn | Hơn 200 ứng viên từ 55 tuổi trở lên ở Mỹ bị tự động từ chối vì tuổi, đều có bằng cử nhân trở lên [1] <br> Ngưỡng loại: nữ từ 55 tuổi, nam từ 60 tuổi [1] <br> Ứng viên đại diện nộp ngày 29/03/2020 bị từ chối ngay, nộp lại ngày 30/03/2020 với ngày sinh khác thì được mời phỏng vấn [1] <br> Số tiền thỏa thuận: 365.000 USD, cho các ứng viên bị ảnh hưởng [2] <br> Hiệu lực consent decree: 5 năm kể từ ngày có hiệu lực, hoặc 3 năm kể từ ngày bị đơn nối lại hoạt động tuyển gia sư tại Mỹ, lấy mốc nào muộn hơn [2] |
+| 6. Nguồn | [1] EEOC v. iTutorGroup, Inc. et al., Case 1:22-cv-02565, Amended Complaint (Document 8), Tòa án Liên bang quận Đông New York, nộp 03/08/2022 · https://storage.courtlistener.com/recap/gov.uscourts.nyed.479565/gov.uscourts.nyed.479565.8.0.pdf (mục 19 và phần mở đầu) <br> [2] EEOC v. iTutorGroup, Inc. et al., Consent Decree (Document 24-1, bản đề xuất đính kèm Notice of Settlement), E.D.N.Y., nộp 09/08/2023; trên docket, Document 26 ngày 08/09/2023 ghi tòa đã chấp thuận bản đề xuất 25-1 · https://storage.courtlistener.com/recap/gov.uscourts.nyed.479565/gov.uscourts.nyed.479565.24.1.pdf · docket: https://www.courtlistener.com/docket/63288748/equal-employment-opportunity-commission-v-itutorgroup-inc/ (truy cập 08/12/2026) |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận (nguồn nói gì):** EEOC cáo buộc trong đơn kiện [1] rằng phần mềm được lập trình để tự động loại theo tuổi và giới tính, và hơn 200 ứng viên bị loại; consent decree nêu mức 365.000 USD [2] và ghi rõ không phải là thừa nhận vi phạm; bị đơn nộp bản trả lời phủ nhận (docket, Document 15 và 18). <br> **Nhận định của tôi:** vì quy tắc loại nằm sẵn trong form nên recruiter có thể không bao giờ thấy những hồ sơ này; đây là suy luận, đơn kiện không mô tả quy trình xem xét của công ty. Case này cho thấy tác hại không cần model học máy phức tạp: một quy tắc cứng cũng đủ gây hại, và việc nó tự động hóa làm hại lan rộng nhanh. <br> **Chưa có bằng chứng:** phần mềm có dùng machine learning hay chỉ là quy tắc lập trình (đơn kiện dùng chữ "programming" và không nói tới machine learning), nên tôi xếp đây là hệ thống thuật toán tham gia quyết định; ngoài ra tôi chưa mở bản consent decree 25-1 mà tòa thực sự chấp thuận, chỉ mở bản đề xuất 24-1 nên số tiền và thời hạn ở trên theo bản 24-1; và chưa có phán quyết của tòa về việc có vi phạm hay không. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Ứng viên nhập ngày sinh vào form nộp hồ sơ trực tuyến và phần mềm tự động từ chối **ngay lúc nộp**, trước khi có người xem hồ sơ [1] |
+| 2. Stakeholder bị ảnh hưởng | Ứng viên nữ từ 55 tuổi và nam từ 60 tuổi (một ứng viên đại diện, "Charging Party" trong đơn kiện, và hơn 200 người khác không nêu tên); iTutorGroup và các công ty liên quan; học sinh và đội ngũ gia sư (gián tiếp: nguồn gia sư bị thu hẹp, nguy cơ, nguồn không đo) |
+| 3. Failure mode | Thiên lệch (bias / fairness). Căn cứ: đơn kiện [1] nêu phần mềm loại theo tuổi và giới tính, và cùng một hồ sơ chỉ khác ngày sinh cho kết quả khác nhau. Đây là cáo buộc, không phải phán quyết. |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: lỗi nằm ở **logic quyết định do con người lập trình trong phần mềm nhận hồ sơ**, gần nhất với lớp Model/quyết định trong system map, vì đơn kiện [1] mô tả "programming" quy tắc tuổi và không mô tả dữ liệu huấn luyện. Cũng có thể xem là thiếu Safety system (không có kiểm soát nào chặn quy tắc loại theo tuổi) nhưng nguồn không nói. |
+| 5. Harm xảy ra là gì? | **Ứng viên lớn tuổi:** bị loại tự động vì tuổi và mất cơ hội phỏng vấn (đã xảy ra theo cáo buộc [1], công ty phủ nhận; consent decree [2] chi 365.000 USD cho nhóm này). **iTutorGroup:** bị kiện, chi trả theo decree và chịu giám sát trong thời hạn decree [2] (đã xảy ra). **Học sinh, gia sư đang làm:** nguy cơ, nguồn không đề cập. |
+| 6. Harm lens | Opportunity loss (mất cơ hội việc làm) · Dignity loss (bị đánh giá chỉ bằng tuổi) |
+| 7. Severity | Cao: ứng viên bị từ chối ngay ở bước nộp hồ sơ, chạm tới cơ hội việc làm; một ứng viên chỉ đổi ngày sinh đã được mời phỏng vấn [1]. |
+| 8. Scale | Hơn 200 ứng viên từ 55 tuổi trở lên ở Mỹ bị loại [1]. Đây là mức tối thiểu theo nguồn; không có số ứng viên ngoài Mỹ. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Hơn 200 ứng viên bị loại trong khoảng từ cuối 03/2020 đến đầu 04/2020 [1]; nguồn không cho biết tổng số hồ sơ nên không tính được tỷ lệ. |
+| 11. Vì sao? | Severity dựa trên mô tả cơ chế loại tự động và kết quả trước, sau khi đổi ngày sinh [1]. Scale và Frequency lấy từ con số "hơn 200" và khoảng thời gian trong đơn kiện [1]. Probability không chấm được vì nguồn không công bố tổng số hồ sơ nộp trong giai đoạn đó, nên không biết tỷ lệ ứng viên thuộc nhóm bị loại thực sự bị loại. |
